@@ -1,0 +1,11 @@
+{
+  "/not-found": "app/not-found.js",
+  "/(user)/applications/page": "app/(user)/applications/page.js",
+  "/(admin)/manage-applications/page": "app/(admin)/manage-applications/page.js",
+  "/(user)/jobs/page": "app/(user)/jobs/page.js",
+  "/user/interview/[applicationId]/page": "app/user/interview/[applicationId]/page.js",
+  "/user/jobs/[id]/page": "app/user/jobs/[id]/page.js",
+  "/(user)/jobs/[id]/page": "app/(user)/jobs/[id]/page.js",
+  "/(user)/profile/page": "app/(user)/profile/page.js",
+  "/user/jobs/page": "app/user/jobs/page.js"
+}
